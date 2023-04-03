@@ -1,5 +1,5 @@
 Unit Test examples
-| Test timestamp CRC | Timestamp CRC formatted | Timestamp represented in UTC |
+| Raw Timestamp | Timestamp CRC formatted | Timestamp represented in UTC |
 |---|---|---|
 | 2021-02-15T00:00:00|            2021-02-15T00:00:00.000000|2021-02-15T06:00:00.000000|
 | 2021-03-09T00:00:00|            2021-03-09T00:00:00.000000|2021-03-09T06:00:00.000000|
